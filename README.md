@@ -7,7 +7,6 @@
 **Framework:** FastAPI  
 **Database:** MySQL  
 **ORM:** SQLAlchemy  
-**API Testing:** Postman  
 **API Documentation:** Swagger UI  
 
 ---
